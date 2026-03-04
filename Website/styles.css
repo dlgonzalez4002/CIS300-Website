@@ -59,6 +59,10 @@ h2, h3{
     text-align: center;
 }
 
+.bold{
+    font-weight: bold;
+}
+
 .feature{
     display: flex;
     align-items: flex-start;
@@ -87,7 +91,7 @@ h2, h3{
     flex-wrap: wrap;
 }
 
-.recipe img{
+.recipe-card img{
     width: 200px;
     height: auto;
     border-radius: 10px;
@@ -96,11 +100,11 @@ h2, h3{
     
 }
 
-.recipe{
+.recipe-card{
     text-align: center;
 }
 
-.recipe p{
+.recipe-card p{
     font-size: 1.1em;
     flex: 1;
     color: #F4ECD6;
@@ -116,8 +120,88 @@ h2, h3{
     flex: 1;
     font-size: 1.2em;
     color: #F4ECD6;
+    margin-left: 8em;
+    background-color: #310A31;
+    border: #A7CAB1 4px solid;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10em;
 }
 
 .about-content video {
     max-width: 100%;
+    margin-right: 10em;
+    border: #A7CAB1 4px solid;
+    border-radius: 10px;
+}
+
+.recipe-intro{
+    display: flex;
+    align-items: flex-start;
+    gap: 1em;
+    background-color: #310A31;
+    border: #A7CAB1 4px solid;
+    max-width: 60%;
+    border-radius: 10px;
+}
+
+.recipe-intro img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 40px;
+    padding: 0.5em;
+}
+
+.recipe-intro h2{
+    flex: 1;
+    font-size: 2em;
+    padding-top: 80px;
+}
+
+.recipe{
+    background-color: #310A31;
+    border:#A7CAB1 4px solid;
+    border-radius: 10px;
+    padding: 10px;
+    max-width: 50%;
+}
+
+.recipe h2{
+    text-align: left;
+}
+
+.ingredients-container{
+    display: flex;
+    gap: 50px;
+}
+
+.divider{
+    height: 40px;
+}
+
+table {
+    border-collapse: collapse;
+    min-width: 250px;
+}
+
+th, td {
+    border: #A7CAB1 2px solid;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #310A31;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    background:#310A31;
+    border: #A7CAB1 4px solid;
+    border-radius: 10px;
+    padding: 20px;
 }

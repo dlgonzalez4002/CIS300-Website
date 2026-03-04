@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daniel's Food Journal</title>
     <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Daniel's Food Journal - A collection of my favorite recipes including breakfast, lunch, dinner, and dessert.">
 </head>
 <body>
     <header><h1><span class="title"><a href="index.html">Daniel's Food Journal</a></span></h1></header>
@@ -30,16 +31,16 @@
         </section>
         <h3>My Favorite Recipes</h3>
         <section class="favorites">
-            <div class="recipe">
-                <img src="chkmeatballs.jpg" alt="chicken meatballs">
+            <div class="recipe-card">
+                <a href="lunch.html"><img src="chkmeatballs.jpg" alt="chicken meatballs"></a>
                 <p>Rosemary Chicken Meatballs with Tomato Orzo</p>
             </div>
-            <div class="recipe">
+            <div class="recipe-card">
                 <img src="gateau.jpg" alt="gateau">
                 <p>Gateau de St. Honore</p>
             </div>
-            <div class="recipe">
-                <img src="dumplings.jpg" alt="dumplings">
+            <div class="recipe-card">
+                <img src="porkdumplings.jpg" alt="dumplings">
                 <p>Pork Dumplings</p>
             </div>
         </section>
@@ -51,16 +52,32 @@
                     I can remember and have always found it to be a great way to relax and unwind after a long day<br>
                     I started this blog as a way to share my favorite recipes with others and to connect with other food lovers.<br>
                     I hope you enjoy the recipes and find some inspiration for your next meal!<br>
-                    The video to the right is a tutorial done by one of my favorite chefs, Claire Saffitz. She is a pastry chef who has<br>
+                    The video to the right is a tutorial done by one of my favorite chefs, <a href="https://www.youtube.com/results?search_query=claire+saffitz">Claire Saffitz</a>. She is a pastry chef who has<br>
                     a YouTube channel called "Dessert Person" where she shares recipes and tutorials for all kinds of desserts.<br>
                     I highly recommend checking out her channel if you are interested in learning how to make delicious desserts!<br>
                 </p>
-                <video controls width="600">
+                <video controls height="600">
                     <source src="videoplayback.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
             </div>
         </section>
+        <div class="divider"></div>
+        <h3>Think there should be more recipes? Add one here!</h3>
+        <form>
+            <label for="recipe-name">Recipe Name:</label><br>
+            <input type="text" id="recipe-name" name="recipe-name"><br>
+            <label for="recipe-description">Recipe Ingredients:</label><br>
+            <textarea id="recipe-description" name="recipe-description" rows="4" cols="50"></textarea><br>
+            <label for="recipe-instructions">Recipe Instructions:</label><br>
+            <textarea id="recipe-instructions" name="recipe-instructions" rows="4" cols="50"></textarea><br>
+            <label for="recipe-servings">Recipe servings:</label><br>
+            <input type="text" id="recipe-servings" name="recipe-servings"><br>
+            <input type="submit" value="Submit">
+        </form>
+        <div class="divider"></div>
+        <h3>Contact Me</h3>
+        <p>If you have any questions or comments about the recipes, please feel free to contact me at dlgonz12@asu.edu</p>
     </main>
 </body>
 </html>
